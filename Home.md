@@ -1,4 +1,3 @@
-![](https://drive.google.com/open?id=0B9gogpny5U7sUklEOGE2bXNpbjg)
 Welcome to the Pearl wiki!
 
 The project that you will find here is a software that manage traffic inquiries.
